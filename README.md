@@ -1,7 +1,7 @@
 # Mais Uma Volta
 **Davi Casteliano · Capa do Meu Álbum**
 
-![Capa de Mais Uma Volta. Um disco azul com centro vermelho ocupa quase todo o papel. Uma linha vermelha atravessa os sulcos e dá uma volta por fora do disco.](./capa.png)
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/f22215bf-7b4a-400c-8a0a-64d13891c752" />
 
 ## Por que esse título?
 
